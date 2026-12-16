@@ -1,0 +1,25 @@
+---
+import Base from "../layouts/Base.astro";
+import Nav from "../components/Nav.astro";
+import Hero from "../components/Hero.astro";
+import Features from "../components/Features.astro";
+import Comparison from "../components/Comparison.astro";
+import Pillars from "../components/Pillars.astro";
+import Install from "../components/Install.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Base
+  title="Fjord"
+  description="Manage Docker Compose projects and containers on OrbStack from the VS Code sidebar."
+>
+  <Nav />
+  <main id="top">
+    <Hero />
+    <Features />
+    <Comparison />
+    <Pillars />
+    <Install />
+  </main>
+  <Footer />
+</Base>

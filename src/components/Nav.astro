@@ -1,0 +1,26 @@
+---
+import "../styles/sections.css";
+---
+
+<header class="nav" data-nav>
+  <a class="nav__brand" href="#top">Fjord</a>
+  <nav aria-label="Primary">
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="https://github.com/prince-appiah/fjord" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<script>
+  const nav = document.querySelector<HTMLElement>("[data-nav]");
+  const hero = document.querySelector<HTMLElement>("[data-hero]");
+
+  if (nav && hero) {
+    const update = () => {
+      nav.classList.toggle("is-solid", hero.getBoundingClientRect().bottom <= nav.offsetHeight);
+    };
+    addEventListener("scroll", update, { passive: true });
+    addEventListener("resize", update);
+    update();
+  }
+</script>

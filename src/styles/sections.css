@@ -1,0 +1,255 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  color: var(--white);
+  font-size: 0.95rem;
+}
+
+.nav.is-solid {
+  padding-block: 14px;
+  background: var(--deep);
+}
+
+.nav__brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.nav nav {
+  display: flex;
+  gap: 28px;
+}
+
+.nav nav a {
+  text-decoration: none;
+}
+
+.nav nav a:hover {
+  text-decoration: underline;
+}
+
+section[id] {
+  scroll-margin-top: 56px;
+}
+
+code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--paper-2);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em;
+}
+
+.features,
+.comparison,
+.pillars,
+.install {
+  padding: clamp(72px, 10vw, 128px) 0;
+}
+
+.comparison h2,
+.pillars h2,
+.install h2 {
+  max-width: 18ch;
+  font-size: clamp(32px, 4.6vw, 60px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+  padding: clamp(32px, 5vw, 64px) 0;
+}
+
+.feature + .feature {
+  border-top: 1px solid var(--line);
+}
+
+.feature:nth-of-type(even) .feature__shot {
+  order: -1;
+}
+
+.feature--text {
+  grid-template-columns: 1fr;
+}
+
+.feature h3 {
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.feature p {
+  max-width: 30rem;
+  margin-top: 14px;
+  font-size: 1.15rem;
+}
+
+.feature__shot {
+  width: 100%;
+  max-width: 560px;
+  justify-self: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.comparison {
+  background: var(--paper-2);
+}
+
+.comparison__cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.comparison__col {
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.comparison__col--with {
+  border-color: var(--deep);
+  background: var(--deep);
+  color: var(--white);
+}
+
+.comparison__col h3 {
+  font-size: 1.25rem;
+}
+
+.comparison__col ul {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+.comparison__col li {
+  position: relative;
+  padding-left: 1.4rem;
+}
+
+.comparison__col li::before {
+  content: "\00d7";
+  position: absolute;
+  left: 0;
+}
+
+.comparison__col--with li::before {
+  content: "+";
+}
+
+.comparison__col--with code {
+  background: rgb(255 255 255 / 0.12);
+}
+
+.pillars__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pillars__list li {
+  padding-top: 20px;
+  border-top: 2px solid var(--deep);
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.install {
+  background: var(--deep);
+  color: var(--white);
+}
+
+.install__routes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.install__route {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 32px;
+  border: 1px solid rgb(255 255 255 / 0.25);
+  border-radius: 8px;
+}
+
+.install__route h3 {
+  font-size: 1.25rem;
+}
+
+.install__route p {
+  flex: 1;
+}
+
+.install code {
+  background: rgb(255 255 255 / 0.12);
+}
+
+.install__requirements {
+  margin-top: 28px;
+}
+
+.footer {
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+@media (max-width: 760px) {
+  .nav {
+    padding: 16px 20px;
+  }
+
+  .nav nav {
+    gap: 16px;
+  }
+
+  .feature,
+  .comparison__cols,
+  .install__routes,
+  .pillars__list {
+    grid-template-columns: 1fr;
+  }
+
+  .feature:nth-of-type(even) .feature__shot {
+    order: 0;
+  }
+}

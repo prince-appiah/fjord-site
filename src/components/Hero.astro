@@ -1,0 +1,61 @@
+---
+import { Image } from "astro:assets";
+import hero from "../assets/hero.jpg";
+import tree from "../assets/shots/tree.png";
+import "../styles/hero.css";
+---
+
+<section
+  class="hero"
+  data-hero
+  data-photo-w={hero.width}
+  data-photo-h={hero.height}
+  data-focus-x="0.559"
+  data-focus-y="0.778"
+  aria-label="Fjord"
+>
+  <div class="hero__stage">
+    <div class="hero__top">
+      <div class="hero__world">
+        <Image
+          class="hero__photo"
+          data-photo
+          src={hero}
+          width={3000}
+          alt="A ship on Geirangerfjord, Norway"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero__tint"></div>
+      <div class="hero__copy" data-copy>
+        <h1>Your OrbStack containers, in the sidebar.</h1>
+        <p>
+          Compose projects and their containers, live in VS Code. Start, stop, read logs and open a
+          shell without leaving the editor.
+        </p>
+        <div class="hero__buttons">
+          <a class="btn btn--solid" href="#install">Install</a>
+          <a class="btn btn--line" href="https://github.com/prince-appiah/fjord" rel="noopener"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="hero__panel" data-panel>
+      <h2>Every project. Every container. One sidebar.</h2>
+      <Image
+        src={tree}
+        width={608}
+        alt="Fjord sidebar showing compose projects and their containers"
+      />
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initHero } from "../lib/hero.ts";
+
+  const hero = document.querySelector<HTMLElement>("[data-hero]");
+  if (hero) initHero(hero);
+</script>

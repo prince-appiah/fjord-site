@@ -1,0 +1,26 @@
+---
+const repo = "https://github.com/prince-appiah/fjord";
+---
+
+<section id="install" class="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <h2 id="install-title">Keep your hands on the code.</h2>
+    <div class="install__routes">
+      <div class="install__route">
+        <h3>VS Code</h3>
+        <p>Download the <code>.vsix</code>, then choose Install from VSIX in the Extensions view.</p>
+        <a class="btn btn--solid" href={`${repo}/releases`} rel="noopener">GitHub Releases</a>
+      </div>
+      <div class="install__route">
+        <h3>VSCodium and other editors</h3>
+        <p>Install from the Open VSX registry.</p>
+        <a
+          class="btn btn--solid"
+          href="https://open-vsx.org/extension/prince-appiah/fjord"
+          rel="noopener">Open VSX</a
+        >
+      </div>
+    </div>
+    <p class="install__requirements">Requires macOS, OrbStack and VS Code 1.100 or newer.</p>
+  </div>
+</section>

@@ -1,0 +1,58 @@
+---
+import { Image } from "astro:assets";
+import tree from "../assets/shots/tree.png";
+import menu from "../assets/shots/menu-options.png";
+import logs from "../assets/shots/logs.png";
+---
+
+<section id="features" class="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title" class="visually-hidden">Features</h2>
+
+    <article class="feature">
+      <div class="feature__text">
+        <h3>Projects first</h3>
+        <p>Compose projects with live status, and their containers underneath.</p>
+      </div>
+      <Image
+        class="feature__shot"
+        src={tree}
+        width={608}
+        alt="Fjord sidebar listing compose projects with their containers and status"
+      />
+    </article>
+
+    <article class="feature">
+      <div class="feature__text">
+        <h3>Start, stop and restart</h3>
+        <p>A whole project or a single container.</p>
+      </div>
+      <Image
+        class="feature__shot"
+        src={menu}
+        width={644}
+        alt="Container menu with Stop, Restart, Show Logs, Open Shell and Open in Browser"
+      />
+    </article>
+
+    <article class="feature">
+      <div class="feature__text">
+        <h3>Logs and a shell</h3>
+        <p>In the integrated terminal.</p>
+      </div>
+      <Image
+        class="feature__shot"
+        src={logs}
+        width={1162}
+        alt="Container logs in the integrated terminal"
+      />
+    </article>
+
+    <article class="feature feature--text">
+      <div class="feature__text">
+        <h3>Open in the browser</h3>
+        <p>A container at its <code>.orb.local</code> address, or a project's compose file.</p>
+      </div>
+    </article>
+  </div>
+</section>
